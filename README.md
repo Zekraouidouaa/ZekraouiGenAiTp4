@@ -53,4 +53,4 @@ Open the local URL printed by Streamlit. Set `MODEL_ID` to use another compatibl
 
 ## Demo
 
-Demo video: **add the recorded 1-minute app walkthrough link here**.
+Demo video: [Here](https://drive.google.com/file/d/1bAyYv4KUQA0nra6a7pTz3jIZyebN6cx0/view?usp=sharing) 
