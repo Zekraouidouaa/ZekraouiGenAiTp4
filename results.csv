@@ -1,0 +1,5 @@
+split/metric,before (base),after (GRPO)
+val mean reward,0.3185,0.337
+val pass@1,0.2778,0.2778
+test mean reward,0.3387,0.4133
+test pass@1,0.27,0.334
