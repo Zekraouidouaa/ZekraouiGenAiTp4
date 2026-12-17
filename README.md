@@ -1,3 +1,7 @@
+# Students : 
+- Zekraoui Douaa 
+- Mahdjoubi Nour Elhouda
+
 # MBPP Code Generation with GRPO
 
 This project fine-tunes Qwen2.5-0.5B-Instruct with Group Relative Policy Optimization (GRPO) on MBPP. Given a short programming task, the model generates a Python implementation. The reward is the fraction of provided unit tests passed, as implemented in `reward.py`.
